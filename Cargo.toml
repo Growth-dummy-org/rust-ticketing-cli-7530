@@ -1,0 +1,6 @@
+[package]
+name = "rust-ticketing-cli-7530"
+version = "0.1.2"
+edition = "2021"
+
+[dependencies]
